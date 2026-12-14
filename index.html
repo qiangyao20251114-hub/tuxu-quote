@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f1">
+    <meta name="description" content="用图序制作带图报价单。导入 Excel 表格，按货号或 SKU 自动匹配产品照片，检查缺图、重图和单价，导出 PDF 产品画册或带图 Excel。浏览器本机处理，提供离线体验版。">
+    <title>图序 · Excel 按货号批量配图，制作带图报价单与 PDF 产品画册</title>
+    <link rel="stylesheet" href="./site.css">
+    <link rel="icon" href="./app/mark.svg" type="image/svg+xml">
+  </head>
+  <body>
+    <div class="frame">
+      <header>
+        <div class="brand"><img src="app/mark.svg" width="48" height="48" alt="">图序</div>
+        <nav aria-label="资源">
+          <a class="install" href="app/#install"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-down" aria-hidden="true"><path d="M12 13V7"></path><path d="m15 10-3 3-3-3"></path><rect width="20" height="14" x="2" y="3" rx="2"></rect><path d="M12 17v4"></path><path d="M8 21h8"></path></svg>安装应用</a>
+          <a href="examples.zip" download="图序示例文件.zip"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>示例文件</a>
+          <button type="button" id="open" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>使用说明</button>
+        </nav>
+      </header>
+      <main>
+        <div class="copy">
+          <p class="overline">批发报价工具</p>
+          <h1>把商品表变成<br><em>带图报价单</em></h1>
+          <p class="intro">导入 Excel，按货号匹配图片。一次排版，<br class="wrap">导出 PDF 画册和带图 Excel。</p>
+          <div class="action">
+            <a class="primary" href="app/">在线试用 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+            <a href="tuxu-trial.html" download="图序-体验版.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>下载离线体验版</a>
+          </div>
+          <p class="privacy"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>免注册 · 文件仅在本机处理 · 体验版每份 12 款</p>
+        </div>
+        <a class="samples" href="sample.pdf" aria-label="打开两页示例报价单 PDF" target="_blank" rel="noopener">
+          <img class="back" src="page-two.jpg" alt="" width="893" height="1263">
+          <img class="front" src="page-one.jpg" alt="饰品画册式报价单，图片下方标有品名、货号、材质和单价" width="893" height="1263" fetchpriority="high">
+        </a>
+      </main>
+      <footer>
+        <strong>查看成品</strong>
+        <a href="sample.pdf" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>PDF 样张 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+        <a href="price-list.xlsx" download="初夏饰品系列.xlsx"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-table-2" aria-hidden="true"><path d="M3 9h18"></path><path d="M9 3v18"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>Excel 清单 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a>
+        <span>图序 1.0</span>
+      </footer>
+    </div>
+    <dialog aria-labelledby="manual">
+      <div class="heading">
+        <h2 id="manual">制作第一份带图报价单</h2>
+        <form method="dialog"><button aria-label="关闭使用说明"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form>
+      </div>
+      <section>
+        <h3>先试一份现成的</h3>
+        <p>打开在线体验，点击「待处理」。给花语耳钉补上示例图，为星轨戒指选一张图片。分别保存后就能导出 12 款商品。</p>
+        <h3>用自己的 Excel 和商品图片</h3>
+        <p>先点「导入表格」，选择 XLSX 或 CSV，确认货号、品名和对外单价。把货号列设成文本，图片文件名保留前导零和大小写，例如 0012.jpg。</p>
+        <p>在「匹配图片」中选择照片、文件夹或 ZIP。检查缺图、重图和价格，在「版式设置」中填写自己的品牌与客户，再导出 PDF 或 Excel。</p>
+        <h3>下次只改价格</h3>
+        <p>点项目名，另存为副本并导出调价表。修改后重新导入，选择「按货号更新价格」，核对后应用。原来的配图和排版都会保留。</p>
+        <h3>安装到桌面或主屏幕</h3>
+        <p>点首页「安装应用」查看当前设备的步骤，或进入在线试用后点「安装」。iPhone 和 iPad 请在 Safari 中使用「共享」→「添加到主屏幕」。下载的 HTML 可直接离线使用，安装应用请从网页进入。</p>
+        <h3>离线版与项目备份</h3>
+        <p>下载 HTML 后，用电脑上的新版 Chrome 或 Edge 双击打开。表格和照片保存在当前浏览器。请在「我的项目」下载 .tuxu 备份，换浏览器或换到完整版时导入即可。备份和核对表请留作内部使用。</p>
+        <p>体验版每个项目最多 12 款，完整版最多 500 款。需要更多容量时，请向提供体验版的店铺咨询。示例图片和价格仅用于演示。</p>
+      </section>
+      <a class="start" href="app/">开始在线试用 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+    </dialog>
+    <script src="guide.js"></script>
+  </body>
+</html>
