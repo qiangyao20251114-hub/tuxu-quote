@@ -1,9 +1,15 @@
 const install = document.querySelector('a.install')
+const apk = document.querySelector('a.apk')
+if (apk && /Android/i.test(navigator.userAgent)) {
+  document.querySelector('.action .primary').classList.remove('primary')
+  apk.classList.add('primary')
+  if (/MicroMessenger/i.test(navigator.userAgent)) document.querySelector('.wechat-hint').hidden = false
+}
 let promptEvent
 let busy = false
 let installed = false
 
-if (typeof navigator.install === 'function') install.lastChild.textContent = '安装应用'
+if (typeof navigator.install === 'function') install.lastChild.textContent = '安装 PWA'
 
 function openAppLink() {
   installed = true
@@ -15,7 +21,7 @@ function openAppLink() {
 window.addEventListener('beforeinstallprompt', (event) => {
   event.preventDefault()
   promptEvent = event
-  if (!installed) install.lastChild.textContent = '安装应用'
+  if (!installed) install.lastChild.textContent = '安装 PWA'
 })
 window.addEventListener('appinstalled', openAppLink)
 install.addEventListener('click', async (event) => {
@@ -39,7 +45,7 @@ install.addEventListener('click', async (event) => {
     if (installed) return
     if (error?.name !== 'AbortError') location.assign(install.href)
     else {
-      install.lastChild.textContent = '安装选项'
+      install.lastChild.textContent = 'PWA 指南'
       install.dataset.manual = 'true'
     }
   } finally {

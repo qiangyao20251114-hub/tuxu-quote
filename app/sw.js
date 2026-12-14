@@ -1,7 +1,7 @@
 const scope = self.registration.scope
 const prefix = 'tuxu:' + scope + ':'
-const cacheName = prefix + "50962dce541511d8"
-const included = ["./NOTICE.txt","./OFL.txt","./app-192.png","./app-512.png","./app-maskable.png","./assets/index-udu_hRco.js","./assets/style-BmNIrgkd.css","./assets/tuxu.ttf-GsVhgYfY.zlib","./index.html","./manifest.webmanifest","./mark.svg"]
+const cacheName = prefix + "a985409a27ceb93f"
+const included = ["./NOTICE.txt","./OFL.txt","./app-192.png","./app-512.png","./app-maskable.png","./assets/index-BFmNSFp3.js","./assets/style-BmNIrgkd.css","./assets/tuxu.ttf-GsVhgYfY.zlib","./index.html","./manifest.webmanifest","./mark.svg"]
 // Some static hosts redirect index.html to the directory. Cache the final navigation URL.
 const urls = included.map((path) => new URL(path === './index.html' ? './' : path, scope).href)
 self.addEventListener('install', (event) => {
