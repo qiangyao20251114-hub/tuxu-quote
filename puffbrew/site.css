@@ -1,0 +1,83 @@
+@font-face{font-family:Nunito;src:url(play/assets/nunito-BVB1fGs6.woff2);font-weight:900;font-display:swap}
+@font-face{font-family:Tea;src:url(play/assets/tea-CxJUFhV6.woff2);font-weight:790;font-display:swap}
+*{box-sizing:border-box}
+[hidden],.symbols{display:none!important}
+html{background:#091535;color:#fff7df;font:700 16px/1.5 Nunito,Tea,"PingFang SC","Microsoft YaHei",sans-serif;color-scheme:dark}
+body{position:relative;isolation:isolate;margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;text-align:center;overflow-x:hidden;text-shadow:0 2px 4px #070926,0 0 12px #040a22}
+body:before,body:after{content:'';position:absolute;inset:0;z-index:-2;background:center/cover url(play/assets/brook-m4SPivxW.webp)}
+body:after{z-index:-1;background:radial-gradient(ellipse 42% 48% at 31% 53%,#040f38e6 5%,#09194cc9 40%,transparent 98%),linear-gradient(#02082178,transparent 25%,transparent 68%,#031033d9)}
+h1,p,h2,h3{margin:0}
+a,button{color:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.46em;border:none;background:none;cursor:pointer;padding:0;min-height:44px;font:inherit;text-shadow:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:hover,button:hover{color:#ffdc83}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}
+svg{height:1.16em;width:1.16em;fill:none;stroke:currentColor;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header,footer,nav,main,.actions{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:0 max(5vw,20px);width:100%;max-width:1650px;margin:auto}
+header{height:clamp(74px,11vh,112px)}
+.small-logo{width:clamp(137px,14vw,190px);filter:drop-shadow(0 3px 6px #03072c)}
+nav{gap:clamp(18px,2.4vw,45px)}
+#language{border:1px solid #ffe093bd;color:#ffdf94;background:#0d194aca;height:35px;min-height:35px;min-width:54px;border-radius:24px}
+main{flex:1;margin:auto;width:min(85%,1210px);justify-content:space-between;gap:3%;padding:28px 0 56px}
+.intro{width:52%;z-index:1}
+h1 img{width:100%;display:block;filter:drop-shadow(0 5px 3px #300e37) drop-shadow(0 0 18px #ffb23052)}
+.lead{font-size:clamp(17px,1.65vw,26px);letter-spacing:.04em;color:#fff0c7;margin:clamp(20px,3vh,32px) 0 clamp(24px,4.4vh,42px)}
+.actions{justify-content:center;gap:clamp(12px,1.5vw,21px)}
+.primary,.secondary{position:relative;min-width:40%;padding:0 1.3em;height:clamp(56px,5vw,74px);border-radius:5em;border:2px solid #ffda78;font-size:clamp(18px,1.65vw,26px);white-space:nowrap;transition:transform .18s,filter .18s}
+.primary{color:#622904;background:linear-gradient(#fffad7,#ffd665 37%,#ffb121 77%,#ffd76e);box-shadow:inset 0 0 0 2px #fff4a8,0 4px 0 #a55116,0 7px 18px #15042798,0 0 26px #ffb12265;text-shadow:0 1px #fff3bc}
+.secondary{background:linear-gradient(#435692,#203571 34%,#111e54 90%,#334782);box-shadow:inset 0 0 0 2px #ffffff25,0 4px 0 #0a143c,0 7px 18px #15042798;color:#ffe19d}
+.primary:hover,.secondary:hover{transform:translateY(-3px);filter:brightness(1.1)}
+.primary:hover{color:#622904}
+.primary:active,.secondary:active{transform:translateY(2px)}
+.alternative{margin-top:19px;font-size:clamp(15px,1.18vw,19px);color:#ffedbf}
+.alternative span{border-bottom:1px solid #ffedbf91}
+#hint{margin:5px auto;padding:9px 16px;background:#071335ee;border-radius:18px;width:fit-content;font-size:15px}
+#hint button{margin-left:1em;color:#ffda73;min-height:26px}
+#hint input{width:100%}
+.art{width:44%;max-width:56vh;position:relative;margin:0 auto 2%;filter:drop-shadow(0 13px 13px #060627ba)}
+.cat{width:100%;display:block;filter:drop-shadow(0 0 22px #ffcb7854)}
+.puffs{position:absolute;left:-5%;right:-5%;bottom:-10%;display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 4px 3px #0d0d37)}
+.puffs img{width:20.8%;margin-inline:-.8%}
+.puffs img:first-child{transform:rotate(-14deg) translateY(-11%)}
+.puffs img:nth-child(2){transform:rotate(-7deg) translateY(5%)}
+.puffs img:nth-child(3){width:23%;transform:translateY(13%);filter:drop-shadow(0 0 10px #ffb93e83);z-index:1}
+.puffs img:nth-child(4){transform:rotate(7deg) translateY(5%)}
+.puffs img:last-child{transform:rotate(14deg) translateY(-10%)}
+footer{height:70px;font-size:14px;color:#efe6cc}
+dialog{background:linear-gradient(140deg,#172652,#060e2d 85%);border:2px solid #f7c760;border-radius:25px;color:#fff6dc;max-height:88vh;max-height:88dvh;width:min(90%,500px);padding:28px;text-align:left;box-shadow:0 15px 46px #010424aa}
+dialog::backdrop{background:#010623bf;backdrop-filter:blur(6px)}
+dialog h2{color:#ffd980;font-size:25px;text-align:center;margin-bottom:17px}
+dialog h3{color:#ffda87;margin:17px 0 4px;font-size:18px}
+dialog p{font-family:system-ui,sans-serif;line-height:1.7;font-weight:500}
+dialog a{font-size:14px;margin-top:12px;color:#ffda81}
+.close{position:absolute;right:10px;top:10px;font-size:21px;width:44px}
+#preview{text-align:center;width:min(90%,420px)}
+#preview img{display:block;height:min(46vh,440px);width:auto;max-width:100%;object-fit:contain;border-radius:15px;margin:12px auto 6px}
+#preview a{height:48px;font-size:18px}
+@media(max-width:980px){main{width:91%}.intro{width:54%}.art{width:42%}.primary,.secondary{padding-inline:1em}}
+@media(max-width:740px) and (orientation:portrait),(max-width:590px){
+  body:after{background:linear-gradient(#03072688,transparent 24%,#05143b30 39%,#041135d9 66%,#060e2fb3)}
+  header{height:62px;padding-inline:4vw}
+  nav{gap:4vw;font-size:14px}
+  nav svg{display:none}
+  .small-logo{width:27vw;max-width:128px}
+  #language{min-width:39px;font-size:13px;min-height:30px;height:30px}
+  main{width:100%;padding:4px 0;flex-direction:column-reverse;justify-content:center;gap:0}
+  .intro{width:min(94%,500px)}
+  .art{width:min(60vw,34vh);width:min(62vw,34svh);max-width:350px;margin:0 auto min(6vh,13vw)}
+  h1 img{width:93%;margin:auto}
+  .lead{font-size:clamp(15px,4.18vw,21px);margin:1.9vh 0 2.8vh;letter-spacing:.012em}
+  .actions{gap:3vw}
+  .primary,.secondary{height:clamp(49px,13.5vw,65px);padding-inline:.84em;min-width:42%;font-size:clamp(15px,4.4vw,21px)}
+  .alternative{margin-top:10px;font-size:14px}
+  footer{height:52px;font-size:12px}
+  #hint{font-size:14px;margin-top:10px}
+}
+@media(max-height:560px) and (orientation:landscape) and (min-width:591px){
+  header,footer{height:44px;font-size:13px}
+  main{padding:8px 0}
+  .small-logo{width:100px}
+  h1 img{width:74%;margin:auto}
+  .primary,.secondary{height:44px;font-size:15px}
+  .lead{margin:10px 0 16px;font-size:15px}
+  .alternative{margin-top:6px;min-height:34px}
+}

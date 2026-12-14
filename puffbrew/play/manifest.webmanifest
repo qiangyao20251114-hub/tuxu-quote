@@ -1,0 +1,29 @@
+{
+  "name": "星绒茶屋 · Puffbrew",
+  "short_name": "星绒茶屋",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#091535",
+  "background_color": "#091535",
+  "description": "给猫店长调一杯茶，踏上轻松的星绒之旅。",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
