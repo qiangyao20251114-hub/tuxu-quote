@@ -3,6 +3,8 @@ let promptEvent
 let busy = false
 let installed = false
 
+if (typeof navigator.install === 'function') install.lastChild.textContent = '安装应用'
+
 function openAppLink() {
   installed = true
   promptEvent = null
@@ -13,6 +15,7 @@ function openAppLink() {
 window.addEventListener('beforeinstallprompt', (event) => {
   event.preventDefault()
   promptEvent = event
+  if (!installed) install.lastChild.textContent = '安装应用'
 })
 window.addEventListener('appinstalled', openAppLink)
 install.addEventListener('click', async (event) => {
@@ -36,7 +39,7 @@ install.addEventListener('click', async (event) => {
     if (installed) return
     if (error?.name !== 'AbortError') location.assign(install.href)
     else {
-      install.lastChild.textContent = '安装指南'
+      install.lastChild.textContent = '安装选项'
       install.dataset.manual = 'true'
     }
   } finally {
